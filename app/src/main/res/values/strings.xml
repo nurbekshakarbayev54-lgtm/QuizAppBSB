@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="splash_title">Welcome</string>
+
+    <string name="app_name_brand">QUIZZY</string>
+    <string name="splash_text">Fanlar bo‘yicha viktorina. Kimyo, biologiya, fizika va boshqalar.</string>
+</resources>

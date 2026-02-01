@@ -1,0 +1,17 @@
+<resources>
+    <color name="opt_bg">#2A2A2A</color>
+    <color name="opt_text">#FFFFFF</color>
+
+    <color name="opt_correct_bg">#1F3D2B</color>
+    <color name="opt_correct_stroke">#2ECC71</color>
+
+    <color name="opt_wrong_stroke">#FF8A00</color>
+    <color name="opt_icon_bg">#303030</color>
+
+    <color name="opt_check_bg">#2ECC71</color>
+    <color name="opt_x_bg">#FF3B30</color>
+
+    <color name="avg_red">#FF3B30</color>
+    <color name="avg_yellow">#FFCC00</color>
+    <color name="avg_green">#2ECC71</color>
+</resources>
